@@ -20,8 +20,8 @@ This list is the starting inventory. It should be updated when tools change. **O
 
 | Supplier | Use | Personal or client information |
 |---|---|---|
-| Netlify (two accounts) | Hosting for the main site and the media host; Netlify Forms for `/quote` | Quote-form submissions; site logs as provided by the platform |
-| Google (Gmail, Analytics 4, Tag Manager, Fonts) | Business mail; visitor analytics; fonts on the public site | Mail and enquiry correspondence; visitor identifiers and usage data; IP addresses received by Fonts and Analytics |
+| Netlify (two accounts) | Hosting for the main site and the media host; Netlify Forms for `/quote` | Quote-form submissions (passed on to the business mailbox); site logs as provided by the platform |
+| Google (Gmail, Analytics 4, Tag Manager, Fonts) | Business mail, including quote-form submissions delivered to the mailbox; visitor analytics; fonts on the public site | Mail and enquiry correspondence; visitor identifiers and usage data; IP addresses received by Fonts and Analytics |
 | GitHub | Public portfolio and, if used, source control | Account identity; repository content the owner chooses to publish |
 | Buffer | Scheduling for Instagram and TikTok | Account identity; published media (must not include confidential client material) |
 | Canva | Design work | Account identity; brand and design files |

@@ -13,9 +13,9 @@
 
 ## Short notice (for the quote form, above the submit button)
 
-By sending this form you ask Aether Design to respond to your project enquiry. We use the details you enter (your name, email, WhatsApp number, business name, industry, website, project needs and budget) for that purpose. The form is processed for us by Netlify, and we read enquiries in our business mailbox. Some of those services are outside South Africa. We do not sell your details. You can ask us for access, correction or deletion through the contact details on this website. The full notice is on our privacy page.
+By sending this form you ask Aether Design to respond to your project enquiry. We use the details you enter (your name, email, WhatsApp number, business name, industry, website, project needs and budget) for that purpose. The form is processed for us by Netlify, and submissions are delivered to our business mailbox. Some of those services are outside South Africa. We do not sell your details. You can ask us for access, correction or deletion through the contact details on this website. The full notice is on our privacy page.
 
-_Retention period in this paragraph should match the owner's decision. Suggested default, still **to confirm with the owner**: 12 months after the last useful contact if no project starts; for the life of a project and a reasonable period afterwards if one does._
+_A retention period is not yet defined and must be set by the owner before this notice is published. Suggested default: 12 months after the last useful contact if no project starts; for the life of a project and a reasonable period afterwards if one does._
 
 ## Full notice (for a `/privacy` page)
 
@@ -25,7 +25,7 @@ Aether Design is a web design and website care studio in Durban, South Africa, r
 
 ### What we collect and why
 
-**Quote enquiries.** If you use the quote form, we collect your name, email address, WhatsApp number, business name, industry, website, a description of your project needs, and budget information you choose to give us. We use this to assess the enquiry, reply to you, and, if we both agree, to start a project. We do not use the form to run automated decision-making about you.
+**Quote enquiries.** If you use the quote form, we collect your name, email address, WhatsApp number, business name, industry, website, a description of your project needs, and budget information you choose to give us. The form is processed by Netlify and the submission is delivered to our business mailbox. We use this to assess the enquiry, reply to you, and, if we both agree, to start a project. We do not use the form to run automated decision-making about you.
 
 **Contact by email or messaging.** If you write to us through the contact details on the website, or through a marketplace such as Fiverr, we keep the correspondence we need to reply and to manage the work.
 
@@ -51,7 +51,7 @@ If we are required by law to disclose information, we will do so only to the ext
 
 ### How long we keep it
 
-Suggested rule, **to confirm with the owner before publication**:
+Suggested rule. A retention period is not yet defined and must be set by the owner before publication:
 
 - Enquiries that do not become a project: 12 months after the last useful contact, then delete or de-identify them.
 - Enquiries that become a project: for the duration of the work and then for as long as we need records for tax, legal or agreed care obligations.

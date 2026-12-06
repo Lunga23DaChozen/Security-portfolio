@@ -48,7 +48,7 @@ Keep a simple inventory of devices and accounts, including both Netlify accounts
 
 ## 7. Incidents and continuity
 
-Report and handle events using the incident response plan, including any duty to notify the Information Regulator and affected people under POPIA. Keep a workable copy of source and brand files off the main computer, and know how work continues during load shedding or a lost device.
+Report and handle events using the incident response plan, including any duty to notify the Information Regulator and affected people under POPIA. Keep a workable copy of source and brand files off the main computer, and test that it can be restored. During utility disruption, work pauses by design; residual availability risk is accepted for now, and a low-cost UPS is recommended. Treat a lost device as an incident.
 
 ## 8. Legal and review
 

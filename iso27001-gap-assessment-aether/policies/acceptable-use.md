@@ -16,7 +16,7 @@ This policy describes acceptable use of the studio's devices, accounts and inter
 
 ## Work devices and accounts
 
-- Use studio accounts for studio work. Do not share logins. Do not leave a session unlocked.
+- Use studio accounts for studio work. Do not share logins. Keep the automatic screen lock enabled, and do not leave a session unlocked.
 - Keep the work PC (and any phone used for business mail or WhatsApp) reserved for a private profile, not a shared family login.
 - Install software only from official sources. Do not install cracked tools or untrusted browser extensions.
 - Keep lab and study environments (including virtual machines) separate from business files, business browsers, and the production sites.

@@ -1,6 +1,6 @@
 # Access control and multi-factor authentication
 
-> **TEMPLATE — not yet adopted.** Review, fill in the approval line, and date it before it is treated as a live policy. This document is part of a public portfolio pack and contains no account secrets. Current MFA status for each account is **to confirm with the owner** before the first access review is closed.
+> **TEMPLATE — not yet adopted.** Review, fill in the approval line, and date it before it is treated as a live policy. This document is part of a public portfolio pack and contains no account secrets. MFA is in place on the studio's cloud accounts. Credential hygiene: adopting a password manager with unique passwords (in progress).
 
 | | |
 |---|---|
@@ -26,7 +26,7 @@ At minimum the inventory must include: Gmail; both Netlify accounts (main site a
 4. **Least privilege.** New tools are added only when there is a clear need. Unused accounts (including leftover placeholders on the website) are removed.
 5. **No sharing.** Logins are not shared with clients or friends. If a contractor is ever engaged, they get their own access, time-bounded, and it is revoked when the work ends.
 6. **Admin work.** Production deploys, DNS, billing and mailbox settings are done only from a managed, locked device on a trusted network.
-7. **Endpoint access.** The work PC uses a unique sign-in, an automatic screen lock, and full-disk encryption once that is confirmed and enabled. A phone used for MFA or business WhatsApp has a strong device lock.
+7. **Endpoint access.** The work PC uses a unique sign-in and an automatic screen lock. Full-disk encryption is being enabled (in progress). A phone used for MFA or business messaging has a strong device lock.
 8. **Review.** Once a quarter, walk the inventory: every account still needed, MFA still on, no forgotten second Netlify (or other) account, and former tools closed.
 
 ## Joiner, mover and leaver

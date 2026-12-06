@@ -6,7 +6,7 @@ Practical cybersecurity work applying what I learned on the Stellenbosch Univers
 
 | Project | Focus | What it shows |
 |---|---|---|
-| [ISO 27001 gap assessment: Aether Design](iso27001-gap-assessment-aether/) | Governance, risk and compliance | ISO/IEC 27001:2022 Annex A review of my own small business, with a risk register, a 30/60/90-day roadmap, a policy pack and a POPIA privacy notice |
+| [ISO 27001 gap assessment: Aether Design](iso27001-gap-assessment-aether/) | Governance, risk and compliance | ISO/IEC 27001:2022 Annex A review of my own small business, with a risk register, a 30/60/90-day roadmap, and a policy pack (POPIA privacy notice and a client confidentiality template) |
 | [SOC phishing and log analysis](soc-phishing-and-log-analysis/) | Blue team / SOC | Phishing triage of a real bank-spoof email and an SSH brute-force investigation across 655k real log lines, with Sigma detections |
 | [AI-assisted secure code review](ai-assisted-secure-code-review/) | AppSec / AI | Static analysis plus an AI review of my own tools, a manual triage of AI false positives, fixes, and before/after scans |
 

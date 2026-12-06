@@ -1,6 +1,6 @@
 # Backup and recovery
 
-> **TEMPLATE — not yet adopted.** Review, fill in the approval line, and date it before it is treated as a live policy. This document is part of a public portfolio pack and contains no account secrets. The studio's current backup arrangements are **to confirm with the owner**.
+> **TEMPLATE — not yet adopted.** Review, fill in the approval line, and date it before it is treated as a live policy. This document is part of a public portfolio pack and contains no account secrets. Backups of studio material are in place. A restore test has not yet been completed (remediation in progress).
 
 | | |
 |---|---|
