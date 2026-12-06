@@ -1,0 +1,87 @@
+X-Portfolio-Note: Redacted and defanged excerpt of a public Nazario
+  Phishing Corpus message (related Standard Bank lure). Recipient addresses and telephone
+  numbers have been removed. URLs and IPv4 addresses are defanged.
+  Do not visit any destination in this file.
+X-Portfolio-Source: https://monkey.org/~jose/phishing/phishing-2022
+X-Portfolio-License: CC-BY-4.0 (Jose Nazario Phishing Corpus)
+Return-Path: noreply@standardbank[.]co[.]za
+Received: from safex[.]az (safex[.]az [178[.]128[.]202[.]108])
+	by imf18.b.hostedemail[.]com (Postfix) with ESMTP id D198F4C9C
+	for <[REDACTED_RECIPIENT]>; Thu,  5 May 2022 07:17:43 +0000 (UTC)
+Received: from [46[.]183[.]219[.]222] (unknown [46[.]183[.]219[.]222])
+	(Authenticated sender: support)
+	by safex[.]az (Postfix) with ESMTPSA id 34320DE942
+	for <[REDACTED_RECIPIENT]>; Thu,  5 May 2022 02:21:47 +0200 (CEST)
+Authentication-Results: imf18.b.hostedemail[.]com;
+	dkim=none;
+	spf=softfail (imf18.b.hostedemail[.]com: 178[.]128[.]202[.]108 is neither permitted nor denied by domain of noreply@standardbank[.]co[.]za) smtp.mailfrom=noreply@standardbank[.]co[.]za;
+	dmarc=fail reason="No valid SPF, No valid DKIM" header.from=standardbank[.]co[.]za (policy=none)
+From: "Standard Bank"<noreply@standardbank[.]co[.]za>
+To: [REDACTED_RECIPIENT]
+Subject: Payment Notification_2022-05-05
+Date: Thu, 05 May 2022 03:21:52 +0300
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="===============[REDACTED_PHONE]=="
+X-Spam-Status: Yes, score=31.30
+
+----- text/plain (redacted, defanged) -----
+Dear User,
+ 
+A payment has been made to your account. Please Sign in Now To view the details of the payment.
+
+That�s why we�ve sent your latest Account eStatement. Please Sign in Now To view or download your statement.
+
+To view this statement, you�ll need to have Adobe PDF Reader installed. To install it, simply: 
+  
+Copy and paste this URL into your browser:.www[.]get[.]adobe[.]com/reader/?promoid=BUIGO 
+Go to the website  
+Click the �download� button and follow the easy steps. Done!
+	  
+   	  	  
+ 
+    	 	 	 	  
+ 
+    	 	  
+ 
+    	 *Terms and conditions apply. 	  
+   	  	  
+ 
+    	  Keeping your money and personal information secure is our priority. If you are concerned about any suspicious activity on your accounts, please call the Fraud Line immediately on: [REDACTED_PHONE].	  
+   	  	  
+ 
+   
+ 
+    	 
+Authorised financial services and registered credit provider (NCRCP15). The Standard Bank of South Africa Limited (Reg. No. 1962/000738/06). Moving Forward is a trademark of The Standard Bank of South Africa Limited. 
+
+The Standard Bank email disclaimer and confidentiality note:
+
+This email, its attachments and any rights attaching hereto are, unless the context clearly indicates otherwise, the property of the Standard Bank Group Limited and/or its subsidiaries ("the group"). It is confidential, private and intended for the addressee only.
+
+Should you not be the addressee and receive this email by mistake, kindly notify the sender, and delete it immediately. Do not disclose or use the email in any manner whatsoever.
+
+Views and opinions expressed in this email are those of the sender unless clearly stated as those of the group.
+
+The group accepts no liability whatsoever for any loss or damages - whatsoever and howsoever incurred - or suffered resulting or arising from the use of this email or its attachments. The group does not warrant the integrity of this email nor that it is free of errors, viruses, interception or interference.
+
+The group will never send you any email or other communication asking you to update or provide confidential information about you or your account. If you have any doubts about the legitimacy of this email or other emails you receive claiming to be from Standard Bank please forward them to.phishing@standardbank[.]co[.]za
+
+For more information about Standard Bank Group Limited see.www[.]standardbank[.]com
+
+Should you wish to unsubscribe, please send an email to:.Unsubscribe@standardbank[.]co[.]za
+
+GMS-2700E 5/18
+
+----- text/html destinations only (defanged; full HTML omitted) -----
+hxxps://www[.]standardbank[.]co[.]za/on/demandware[.]static/-/Library-Sites-SBSharedLibrary/default/dw4ac77d59/common/logo[.]svg
+hxxp://www[.]standardbank[.]co[.]za/static_file/Campaigns/Studio/online2018/GMS-2700/GMS-2700-June-estatement-Eng-29_01[.]jpg
+hxxp://medequipargos[.]com/fixture/edge
+hxxp://www[.]get[.]adobe[.]com/reader/?promoid=BUIGO
+hxxp://www[.]standardbank[.]co[.]za/static_file/Campaigns/Studio/online2018/GMS-2700/GMS-2700-June-estatement-Eng-29_04[.]jpg
+hxxp://www[.]standardbank[.]co[.]za/static_file/Campaigns/Studio/online2018/GMS-2700/GMS-2700-June-estatement-Eng-29_05[.]jpg
+hxxp://www[.]standardbank[.]co[.]za/static_file/Campaigns/Studio/online2018/GMS-2700/GMS-2700-June-estatement-Eng-29_06[.]jpg
+hxxp://www[.]standardbank[.]co[.]za/static_file/Campaigns/Studio/online2018/GMS-2700/GMS-2700-June-estatement-Eng-29_09[.]jpg
+callto:[REDACTED_PHONE]
+hxxp://www[.]standardbank[.]co[.]za/standimg/Campaigns/Studio/online2020/GMS-13514/GMS-13514_15[.]jpg
+hxxp://www[.]standardbank[.]co[.]za/static_file/Campaigns/Studio/online2018/GMS-2700/GMS-2700-June-estatement-Eng-29_12[.]jpg
+hxxps://email[.]mweb[.]co[.]za/zimbra/#

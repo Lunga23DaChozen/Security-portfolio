@@ -1,0 +1,6 @@
+Dec 26 10:55:32 LabSZ sshd[1155]: Server listening on 0[.]0[.]0[.]0 port 902.
+Dec 26 10:55:32 LabSZ sshd[1155]: Server listening on :: port 902.
+Dec 26 10:55:32 LabSZ sshd[1155]: Server listening on 0[.]0[.]0[.]0 port 447.
+Dec 26 10:55:32 LabSZ sshd[1155]: Server listening on :: port 447.
+Dec 26 10:55:32 LabSZ sshd[1155]: Server listening on 0[.]0[.]0[.]0 port 22.
+Dec 26 10:55:32 LabSZ sshd[1155]: Server listening on :: port 22.

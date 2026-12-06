@@ -1,0 +1,41 @@
+# Excerpt 1. First 20 lines of SSH.log (IPv4 addresses defanged)
+Dec 10 06:55:46 LabSZ sshd[24200]: reverse mapping checking getaddrinfo for ns.marryaldkfaczcz.com [173[.]234[.]31[.]186] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 10 06:55:46 LabSZ sshd[24200]: Invalid user webmaster from 173[.]234[.]31[.]186
+Dec 10 06:55:46 LabSZ sshd[24200]: input_userauth_request: invalid user webmaster [preauth]
+Dec 10 06:55:46 LabSZ sshd[24200]: pam_unix(sshd:auth): check pass; user unknown
+Dec 10 06:55:46 LabSZ sshd[24200]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=173[.]234[.]31[.]186 
+Dec 10 06:55:48 LabSZ sshd[24200]: Failed password for invalid user webmaster from 173[.]234[.]31[.]186 port 38926 ssh2
+Dec 10 06:55:48 LabSZ sshd[24200]: Connection closed by 173[.]234[.]31[.]186 [preauth]
+Dec 10 07:02:47 LabSZ sshd[24203]: Connection closed by 212[.]47[.]254[.]145 [preauth]
+Dec 10 07:07:38 LabSZ sshd[24206]: Invalid user test9 from 52[.]80[.]34[.]196
+Dec 10 07:07:38 LabSZ sshd[24206]: input_userauth_request: invalid user test9 [preauth]
+Dec 10 07:07:38 LabSZ sshd[24206]: pam_unix(sshd:auth): check pass; user unknown
+Dec 10 07:07:38 LabSZ sshd[24206]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=ec2-52-80-34-196.cn-north-1.compute.amazonaws.com.cn 
+Dec 10 07:07:45 LabSZ sshd[24206]: Failed password for invalid user test9 from 52[.]80[.]34[.]196 port 36060 ssh2
+Dec 10 07:07:45 LabSZ sshd[24206]: Received disconnect from 52[.]80[.]34[.]196: 11: Bye Bye [preauth]
+Dec 10 07:08:28 LabSZ sshd[24208]: reverse mapping checking getaddrinfo for ns.marryaldkfaczcz.com [173[.]234[.]31[.]186] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 10 07:08:28 LabSZ sshd[24208]: Invalid user webmaster from 173[.]234[.]31[.]186
+Dec 10 07:08:28 LabSZ sshd[24208]: input_userauth_request: invalid user webmaster [preauth]
+Dec 10 07:08:28 LabSZ sshd[24208]: pam_unix(sshd:auth): check pass; user unknown
+Dec 10 07:08:28 LabSZ sshd[24208]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=173[.]234[.]31[.]186 
+Dec 10 07:08:30 LabSZ sshd[24208]: Failed password for invalid user webmaster from 173[.]234[.]31[.]186 port 39257 ssh2
+
+# Excerpt 2. sshd restart after the late-December log gap
+Dec 26 10:55:32 LabSZ sshd[1155]: Server listening on 0[.]0[.]0[.]0 port 902.
+Dec 26 10:55:32 LabSZ sshd[1155]: Server listening on :: port 902.
+Dec 26 10:55:32 LabSZ sshd[1155]: Server listening on 0[.]0[.]0[.]0 port 447.
+Dec 26 10:55:32 LabSZ sshd[1155]: Server listening on :: port 447.
+Dec 26 10:55:32 LabSZ sshd[1155]: Server listening on 0[.]0[.]0[.]0 port 22.
+Dec 26 10:55:32 LabSZ sshd[1155]: Server listening on :: port 22.
+
+# Excerpt 3. Syslog repeat compression of a root brute-force session
+Jan  3 10:07:06 LabSZ sshd[27130]: Failed password for root from 59[.]63[.]188[.]30 port 11972 ssh2
+Jan  3 10:07:20 LabSZ sshd[27130]: message repeated 5 times: [ Failed password for root from 59[.]63[.]188[.]30 port 11972 ssh2]
+
+# Excerpt 4. Shared-IP event: failed root, then accepted suyuxin, 8 seconds later
+Dec 10 16:17:52 LabSZ sshd[15139]: Accepted password for jmzhu from 183[.]62[.]156[.]108 port 18507 ssh2
+Dec 21 12:56:39 LabSZ sshd[19085]: Accepted password for fztu from 183[.]62[.]156[.]108 port 15037 ssh2
+Dec 21 16:07:06 LabSZ sshd[19670]: Accepted password for fztu from 183[.]62[.]156[.]108 port 55745 ssh2
+Dec 21 20:26:55 LabSZ sshd[20313]: Accepted password for fztu from 183[.]62[.]156[.]108 port 6949 ssh2
+Jan  2 11:20:13 LabSZ sshd[3377]: Failed password for root from 183[.]62[.]156[.]108 port 45014 ssh2
+Jan  2 11:20:21 LabSZ sshd[3379]: Accepted password for suyuxin from 183[.]62[.]156[.]108 port 24291 ssh2

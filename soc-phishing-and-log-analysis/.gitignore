@@ -1,0 +1,10 @@
+data/SSH.log
+data/SSH.tar.gz
+data/phishing-2022
+data/*.mbox
+data/nazario-LICENSE.txt
+data/nazario-README.txt
+data/loghub-LICENSE.txt
+__pycache__/
+*.pyc
+.DS_Store

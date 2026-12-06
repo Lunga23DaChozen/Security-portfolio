@@ -1,0 +1,9 @@
+pip-audit 2.10.1
+Date: 6 December 2026, Africa/Johannesburg
+Requirement file: original/bcrypt-password-hash/requirements.txt
+Vulnerability service: PyPI (default)
+
+No known vulnerabilities found
+
+JSON summary:
+{"dependencies": [{"name": "bcrypt", "version": "5.0.0", "vulns": []}], "fixes": []}

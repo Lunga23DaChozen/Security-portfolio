@@ -1,0 +1,7 @@
+Scan date: 06 December 2026 21:16 SAST
+Python: 3.13.5
+bandit: bandit 1.9.4
+semgrep: 1.188.0
+pip-audit: 2.10.1
+Rulesets: bandit default; semgrep p/python and p/security-audit
+Target: fixed

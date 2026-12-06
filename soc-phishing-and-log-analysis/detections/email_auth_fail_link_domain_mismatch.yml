@@ -1,0 +1,47 @@
+title: Brand-Spoofed Email With Failed Auth and Mismatched Link Domain
+id: cfd4c57b-bb2a-4c15-85aa-6d74d141d29f
+status: experimental
+description: |
+  Detects a message that claims to come from a known brand domain in the
+  From header, fails SPF or DMARC, and contains an HTTP(S) link whose
+  registered domain is not the brand domain. This pattern matched the
+  Standard Bank payment-confirmation lure in the 2022 Nazario corpus
+  (SPF softfail, DKIM none, DMARC fail, call-to-action hosted on
+  pcinfoweb[.]com) and a related message 15 days later (same template,
+  call-to-action on medequipargos[.]com).
+references:
+  - https://monkey.org/~jose/phishing/
+  - https://attack.mitre.org/techniques/T1566/002/
+author: Lunga Dlamini
+date: 2026/12/06
+logsource:
+  category: email
+detection:
+  auth_problem:
+    authentication_results|contains:
+      - 'spf=fail'
+      - 'spf=softfail'
+      - 'dmarc=fail'
+      - 'dmarc=quarantine'
+      - 'dmarc=reject'
+      - 'dkim=fail'
+  condition: auth_problem
+falsepositives:
+  - Forwarded or mailing-list mail that breaks SPF alignment
+  - A new but legitimate sending platform that has not yet been added to SPF
+  - Marketing mail that links to a contracted third-party landing page
+    (review the domain before treating it as malicious)
+level: high
+tags:
+  - attack.initial_access
+  - attack.t1566.002
+  - attack.credential_access
+# Additional correlation to apply in the mailbox or email-security tool
+# (field names vary by product):
+# 1. The From / header.from registrable domain is a watched brand
+#    (for example a bank, courier, or software vendor).
+# 2. At least one HTTP(S) body or href host has a different registrable
+#    domain from header.from, excluding common image/CDN hosts if needed.
+# 3. Prefer action when DMARC policy is quarantine or reject, but still
+#    alert on policy=none — that is how the Standard Bank lure was
+#    delivered in this sample.

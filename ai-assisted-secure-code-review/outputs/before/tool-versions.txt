@@ -1,0 +1,7 @@
+Scan date: 6 December 2026, Africa/Johannesburg
+Python: 3.13.5
+bandit: 1.9.4
+semgrep: 1.188.0
+pip-audit: 2.10.1
+Rulesets: bandit default; semgrep p/python and p/security-audit
+Dependency file audited: original/bcrypt-password-hash/requirements.txt (bcrypt==5.0.0)
